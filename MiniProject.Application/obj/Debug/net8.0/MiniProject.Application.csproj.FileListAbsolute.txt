@@ -1,0 +1,17 @@
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.AssemblyInfoInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.AssemblyInfo.cs
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.csproj.CoreCompileInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.csproj.AssemblyReference.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Application.deps.json
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Application.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Application.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Abstractions.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Domain.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Abstractions.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Application\bin\Debug\net8.0\MiniProject.Domain.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProj.32C32B8F.Up2Date
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\refint\MiniProject.Application.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\MiniProject.Application.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Application\obj\Debug\net8.0\ref\MiniProject.Application.dll

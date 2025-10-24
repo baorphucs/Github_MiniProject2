@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CodeBackend\\MiniProject.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\mappings\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\mappings\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\dtos\\newsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\dtos\\newsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\dtos\\menudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\dtos\\menudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\commands\\menus\\handlers\\updatemenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\commands\\menus\\handlers\\updatemenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\commands\\menus\\handlers\\removemenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\commands\\menus\\handlers\\removemenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\commands\\menus\\handlers\\addmenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\commands\\menus\\handlers\\addmenucommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\controllers\\newcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\controllers\\newcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\apiresponses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\apiresponses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|d:\\codebackend\\miniproject.api\\miniproject.infrastructure\\miniproject.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|solutionrelative:miniproject.infrastructure\\miniproject.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|d:\\codebackend\\miniproject.api\\miniproject.domain\\miniproject.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|solutionrelative:miniproject.domain\\miniproject.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\miniproject.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\miniproject.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\miniproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\miniproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|d:\\codebackend\\miniproject.api\\miniproject.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|solutionrelative:miniproject.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|d:\\codebackend\\miniproject.api\\miniproject.infrastructure\\persistence\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD23CDB6-CA2A-4B75-B3A5-BFC673219296}|MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj|solutionrelative:miniproject.infrastructure\\persistence\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\commands\\news\\handlers\\addnewcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\commands\\news\\handlers\\addnewcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|d:\\codebackend\\miniproject.api\\miniproject.domain\\entities\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|solutionrelative:miniproject.domain\\entities\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|d:\\codebackend\\miniproject.api\\miniproject.domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3996B0B-021A-4B4D-87AC-1B6B82C8B2DD}|MiniProject.Domain\\MiniProject.Domain.csproj|solutionrelative:miniproject.domain\\entities\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|d:\\codebackend\\miniproject.api\\miniproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F3F36ADE-E9CD-4844-8A59-EE36F2F15E21}|MiniProject.API\\MiniProject.API.csproj|solutionrelative:miniproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|d:\\codebackend\\miniproject.api\\miniproject.application\\commands\\news\\addnewcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEBAA17B-56CB-493F-9DE0-3AB3F115EDFB}|MiniProject.Application\\MiniProject.Application.csproj|solutionrelative:miniproject.application\\commands\\news\\addnewcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC857908-9966-47F2-8313-A610B9E807D7}|MiniProject.Abstractions\\MiniProject.Abstractions.csproj|d:\\codebackend\\miniproject.api\\miniproject.abstractions\\commands\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC857908-9966-47F2-8313-A610B9E807D7}|MiniProject.Abstractions\\MiniProject.Abstractions.csproj|solutionrelative:miniproject.abstractions\\commands\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC857908-9966-47F2-8313-A610B9E807D7}|MiniProject.Abstractions\\MiniProject.Abstractions.csproj|d:\\codebackend\\miniproject.api\\miniproject.abstractions\\commands\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC857908-9966-47F2-8313-A610B9E807D7}|MiniProject.Abstractions\\MiniProject.Abstractions.csproj|solutionrelative:miniproject.abstractions\\commands\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "MiniProject.Application\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:06:52.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "MiniProject.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:06:45.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewsDto.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\DTOs\\NewsDto.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\DTOs\\NewsDto.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\DTOs\\NewsDto.cs",
+              "RelativeToolTip": "MiniProject.Application\\DTOs\\NewsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:06:42.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MiniProject.API\\appsettings.json",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\appsettings.json",
+              "RelativeToolTip": "MiniProject.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T13:05:14.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "MiniProject.API\\Controllers\\MenuController.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "MiniProject.API\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:30:55.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Program.cs",
+              "RelativeDocumentMoniker": "MiniProject.API\\Program.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Program.cs",
+              "RelativeToolTip": "MiniProject.API\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:46:19.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddMenuCommandHandler.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\AddMenuCommandHandler.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Commands\\Menus\\Handlers\\AddMenuCommandHandler.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\AddMenuCommandHandler.cs",
+              "RelativeToolTip": "MiniProject.Application\\Commands\\Menus\\Handlers\\AddMenuCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:14:24.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RemoveMenuCommandHandler.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\RemoveMenuCommandHandler.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Commands\\Menus\\Handlers\\RemoveMenuCommandHandler.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\RemoveMenuCommandHandler.cs",
+              "RelativeToolTip": "MiniProject.Application\\Commands\\Menus\\Handlers\\RemoveMenuCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:14:27.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MapperProfile.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Mappings\\MapperProfile.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Mappings\\MapperProfile.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Mappings\\MapperProfile.cs",
+              "RelativeToolTip": "MiniProject.Application\\Mappings\\MapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:24:44.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\ApiResponses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "MiniProject.API\\ApiResponses\\ApiResponse.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\ApiResponses\\ApiResponse.cs",
+              "RelativeToolTip": "MiniProject.API\\ApiResponses\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:21:35.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateMenuCommandHandler.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\UpdateMenuCommandHandler.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Commands\\Menus\\Handlers\\UpdateMenuCommandHandler.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\Menus\\Handlers\\UpdateMenuCommandHandler.cs",
+              "RelativeToolTip": "MiniProject.Application\\Commands\\Menus\\Handlers\\UpdateMenuCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:14:28.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuDto.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\DTOs\\MenuDto.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\DTOs\\MenuDto.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\DTOs\\MenuDto.cs",
+              "RelativeToolTip": "MiniProject.Application\\DTOs\\MenuDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:14:14.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MiniProject.Infrastructure",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj",
+              "RelativeToolTip": "MiniProject.Infrastructure\\MiniProject.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T13:03:58.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MiniProject.Domain",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\MiniProject.Domain.csproj",
+              "RelativeDocumentMoniker": "MiniProject.Domain\\MiniProject.Domain.csproj",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\MiniProject.Domain.csproj",
+              "RelativeToolTip": "MiniProject.Domain\\MiniProject.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T13:03:56.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MiniProject.Application",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\MiniProject.Application.csproj",
+              "RelativeDocumentMoniker": "MiniProject.Application\\MiniProject.Application.csproj",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\MiniProject.Application.csproj",
+              "RelativeToolTip": "MiniProject.Application\\MiniProject.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T13:03:50.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MiniProject.API",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\MiniProject.API.csproj",
+              "RelativeDocumentMoniker": "MiniProject.API\\MiniProject.API.csproj",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\MiniProject.API.csproj",
+              "RelativeToolTip": "MiniProject.API\\MiniProject.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T13:03:44.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewController.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Controllers\\NewController.cs",
+              "RelativeDocumentMoniker": "MiniProject.API\\Controllers\\NewController.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Controllers\\NewController.cs",
+              "RelativeToolTip": "MiniProject.API\\Controllers\\NewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:31:01.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "News.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\Entities\\News.cs",
+              "RelativeDocumentMoniker": "MiniProject.Domain\\Entities\\News.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\Entities\\News.cs",
+              "RelativeToolTip": "MiniProject.Domain\\Entities\\News.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:22:21.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddNewCommandHandler.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\News\\Handlers\\AddNewCommandHandler.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Commands\\News\\Handlers\\AddNewCommandHandler.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\News\\Handlers\\AddNewCommandHandler.cs",
+              "RelativeToolTip": "MiniProject.Application\\Commands\\News\\Handlers\\AddNewCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:31:53.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MiniProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "MiniProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:33:11.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuRepository.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\Persistence\\MenuRepository.cs",
+              "RelativeDocumentMoniker": "MiniProject.Infrastructure\\Persistence\\MenuRepository.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Infrastructure\\Persistence\\MenuRepository.cs",
+              "RelativeToolTip": "MiniProject.Infrastructure\\Persistence\\MenuRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T10:18:47.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\Entities\\Menu.cs",
+              "RelativeDocumentMoniker": "MiniProject.Domain\\Entities\\Menu.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Domain\\Entities\\Menu.cs",
+              "RelativeToolTip": "MiniProject.Domain\\Entities\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:32:52.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MiniProject.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MiniProject.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T14:07:51.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddNewCommand.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\News\\AddNewCommand.cs",
+              "RelativeDocumentMoniker": "MiniProject.Application\\Commands\\News\\AddNewCommand.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Application\\Commands\\News\\AddNewCommand.cs",
+              "RelativeToolTip": "MiniProject.Application\\Commands\\News\\AddNewCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:31:49.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Abstractions\\Commands\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "MiniProject.Abstractions\\Commands\\ICommandHandler.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Abstractions\\Commands\\ICommandHandler.cs",
+              "RelativeToolTip": "MiniProject.Abstractions\\Commands\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:30:15.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Abstractions\\Commands\\ICommand.cs",
+              "RelativeDocumentMoniker": "MiniProject.Abstractions\\Commands\\ICommand.cs",
+              "ToolTip": "D:\\CodeBackend\\MiniProject.API\\MiniProject.Abstractions\\Commands\\ICommand.cs",
+              "RelativeToolTip": "MiniProject.Abstractions\\Commands\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:30:09.271Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MiniProject.API.props" />
+</Project>

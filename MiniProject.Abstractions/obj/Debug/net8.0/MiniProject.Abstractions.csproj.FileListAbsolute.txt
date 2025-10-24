@@ -1,0 +1,11 @@
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\bin\Debug\net8.0\MiniProject.Abstractions.deps.json
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\bin\Debug\net8.0\MiniProject.Abstractions.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\bin\Debug\net8.0\MiniProject.Abstractions.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.AssemblyInfoInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.AssemblyInfo.cs
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.csproj.CoreCompileInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\refint\MiniProject.Abstractions.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\MiniProject.Abstractions.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Abstractions\obj\Debug\net8.0\ref\MiniProject.Abstractions.dll

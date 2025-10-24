@@ -1,0 +1,11 @@
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\bin\Debug\net8.0\MiniProject.Domain.deps.json
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\bin\Debug\net8.0\MiniProject.Domain.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\bin\Debug\net8.0\MiniProject.Domain.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.AssemblyInfoInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.AssemblyInfo.cs
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.csproj.CoreCompileInputs.cache
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\refint\MiniProject.Domain.dll
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\MiniProject.Domain.pdb
+D:\CodeBackend\MiniProject.API\MiniProject.Domain\obj\Debug\net8.0\ref\MiniProject.Domain.dll
